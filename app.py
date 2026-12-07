@@ -45,7 +45,7 @@ MODEL_NAME = "gemini-2.5-flash"
 # LOAD KNOWLEDGE BASE
 # -----------------------------
 
-DATA_FOLDER = Path("university_data")
+DATA_FOLDER = Path(".")
 
 def load_documents():
 

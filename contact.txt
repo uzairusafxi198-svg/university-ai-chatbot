@@ -1,0 +1,21 @@
+
+    UNIVERSITY CONTACT INFORMATION
+
+    Admission Office:
+    Handles admission applications and admission queries.
+
+    Finance Office:
+    Handles fee challans and payment-related matters.
+
+    Examination Section:
+    Handles examination schedules, results and transcripts.
+
+    IT Department:
+    Handles student portal and technical support.
+
+    Official office timings:
+    Monday to Friday, 9:00 AM to 4:00 PM.
+
+    These are sample project details and must be verified
+    against actual university information before deployment.
+    

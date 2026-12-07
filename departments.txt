@@ -1,0 +1,18 @@
+
+    UNIVERSITY DEPARTMENTS
+
+    Department of Computer Science:
+    Offers BS Computer Science and advanced computing education.
+
+    Department of Information Technology:
+    Offers BS Information Technology.
+
+    Department of Software Engineering:
+    Focuses on software development, testing and engineering.
+
+    Department of Artificial Intelligence:
+    Focuses on machine learning, deep learning and AI applications.
+
+    Department of Business Administration:
+    Offers business and management education.
+    

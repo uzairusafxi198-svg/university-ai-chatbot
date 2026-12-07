@@ -1,0 +1,28 @@
+
+    UNIVERSITY ADMISSION INFORMATION
+
+    The university offers undergraduate and postgraduate programs.
+
+    Undergraduate programs include:
+    BS Computer Science
+    BS Information Technology
+    BS Software Engineering
+    BS Artificial Intelligence
+    BBA
+
+    Applicants must have completed intermediate education
+    or an equivalent qualification.
+
+    Admission applications are submitted through the
+    university admission portal.
+
+    Required documents:
+    Matric certificate
+    Intermediate certificate
+    CNIC or B-Form
+    Recent photographs
+    Domicile certificate, where required
+
+    Admission decisions are communicated through the
+    official admission portal.
+    
